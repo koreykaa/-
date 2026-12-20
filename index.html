@@ -238,6 +238,29 @@
 .parts-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-bottom: 15px; }
 .part-btn { padding: 10px 0; border: 1px solid #3498db; background: white; color: #3498db; border-radius: 5px; cursor: pointer; font-size: 0.95em; }
 .part-btn:hover { background: #3498db; color: white; }
+	@media (max-width: 800px) {
+	.container {
+		display: block !important;
+	}
+	.main-content {
+		width: 100% !important;
+		max-width: 100% !important;
+		box-sizing: border-box !important;
+		padding: 10px !important;
+	}
+	.nav-panel {
+		position: static !important;
+		width: 100% !important;
+		height: auto !important;
+		box-sizing: border-box !important;
+		border-left: none !important;
+		border-top: 1px solid #ddd !important;
+		box-shadow: none !important;
+	}
+	.nav-grid {
+		grid-template-columns: repeat(8, 1fr) !important;
+	}
+}
 	</style>
 </head>
 
